@@ -1,0 +1,2142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 537ae68724ce82d4ebdf47b4d071117c, type: 3}
+  m_Name: DandelionsChart
+  m_EditorClassIdentifier: Assembly-CSharp::NeonRhythm.SongChartData
+  songId: dandelions
+  songTitle: Dandelions
+  artist: Ruth B.
+  audioClip: {fileID: 8300000, guid: bccfec6d83147e14aab2ff97f4ab2e0b, type: 3}
+  bpm: 117
+  firstBeatOffset: 0.4402
+  forwardSpeed: 16
+  trackHalfWidth: 3.2
+  themes:
+  - themeName: Neon Emerald
+    primaryColor: {r: 0.15, g: 1, b: 0.45, a: 1}
+    secondaryColor: {r: 0.55, g: 1, b: 0.25, a: 1}
+    fogColor: {r: 0.02, g: 0.1, b: 0.05, a: 1}
+    gridOpacity: 0
+    beamLeftColor: {r: 1, g: 0.9, b: 0.15, a: 1}
+    beamCenterColor: {r: 0.25, g: 1, b: 0.45, a: 1}
+    beamRightColor: {r: 0.15, g: 0.88, b: 1, a: 1}
+  - themeName: Electric Cyan
+    primaryColor: {r: 0.1, g: 0.85, b: 1, a: 1}
+    secondaryColor: {r: 0.25, g: 0.48, b: 1, a: 1}
+    fogColor: {r: 0.02, g: 0.06, b: 0.16, a: 1}
+    gridOpacity: 1
+    beamLeftColor: {r: 0.2, g: 0.7, b: 1, a: 1}
+    beamCenterColor: {r: 0.45, g: 1, b: 0.95, a: 1}
+    beamRightColor: {r: 0.35, g: 0.4, b: 1, a: 1}
+  - themeName: Neon Violet
+    primaryColor: {r: 0.88, g: 0.22, b: 1, a: 1}
+    secondaryColor: {r: 1, g: 0.3, b: 0.7, a: 1}
+    fogColor: {r: 0.09, g: 0.02, b: 0.14, a: 1}
+    gridOpacity: 0.35
+    beamLeftColor: {r: 0.75, g: 0.2, b: 1, a: 1}
+    beamCenterColor: {r: 1, g: 0.35, b: 0.85, a: 1}
+    beamRightColor: {r: 0.3, g: 0.85, b: 1, a: 1}
+  - themeName: Solar Cyan
+    primaryColor: {r: 0.15, g: 0.95, b: 0.88, a: 1}
+    secondaryColor: {r: 1, g: 0.85, b: 0.22, a: 1}
+    fogColor: {r: 0.02, g: 0.09, b: 0.13, a: 1}
+    gridOpacity: 1
+    beamLeftColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+    beamCenterColor: {r: 0.2, g: 1, b: 0.65, a: 1}
+    beamRightColor: {r: 0.15, g: 0.85, b: 1, a: 1}
+  - themeName: Indigo Pulse
+    primaryColor: {r: 0.45, g: 0.42, b: 1, a: 1}
+    secondaryColor: {r: 1, g: 0.28, b: 0.65, a: 1}
+    fogColor: {r: 0.04, g: 0.03, b: 0.14, a: 1}
+    gridOpacity: 0.6
+    beamLeftColor: {r: 0.45, g: 0.35, b: 1, a: 1}
+    beamCenterColor: {r: 1, g: 0.35, b: 0.75, a: 1}
+    beamRightColor: {r: 0.25, g: 0.9, b: 1, a: 1}
+  - themeName: Cyber Hyper
+    primaryColor: {r: 1, g: 0.24, b: 0.66, a: 1}
+    secondaryColor: {r: 0.15, g: 0.95, b: 1, a: 1}
+    fogColor: {r: 0.11, g: 0.02, b: 0.1, a: 1}
+    gridOpacity: 1
+    beamLeftColor: {r: 1, g: 0.25, b: 0.65, a: 1}
+    beamCenterColor: {r: 1, g: 0.85, b: 0.3, a: 1}
+    beamRightColor: {r: 0.18, g: 0.95, b: 1, a: 1}
+  notes:
+  - time: 0.440200
+    laneX: 0.000000
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 0.953021
+    laneX: 0.525432
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 1.465841
+    laneX: 0.761250
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 1.978662
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 2.491482
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 3.004303
+    laneX: 0.844247
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 3.517123
+    laneX: 0.254503
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 4.029944
+    laneX: -0.099839
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 4.542764
+    laneX: -0.391673
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 5.055585
+    laneX: -0.657142
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 5.568405
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 6.081226
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 6.594046
+    laneX: -0.422770
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 7.106867
+    laneX: -0.273321
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 7.619687
+    laneX: -0.034645
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 8.132508
+    laneX: 0.251770
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 8.645328
+    laneX: 0.536139
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 9.158149
+    laneX: 0.769032
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 9.670969
+    laneX: 0.429968
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 10.183790
+    laneX: 0.454449
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 10.696610
+    laneX: 0.358219
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 11.209431
+    laneX: 0.158006
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 11.722251
+    laneX: -0.111390
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 12.235072
+    laneX: -0.403141
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 12.747892
+    laneX: -0.186535
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 13.260713
+    laneX: -0.375787
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 13.773533
+    laneX: -0.458002
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 14.286354
+    laneX: -0.418889
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 14.799174
+    laneX: -0.265246
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 15.311995
+    laneX: -0.023780
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 15.824815
+    laneX: -0.216464
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 16.337636
+    laneX: 0.066762
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 16.850456
+    laneX: 0.296665
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 17.363277
+    laneX: 0.433284
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 17.876097
+    laneX: 0.452872
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 18.388918
+    laneX: 0.352023
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 18.901738
+    laneX: 0.628267
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 19.414559
+    laneX: 0.357022
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 19.927379
+    laneX: 0.065436
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 20.440200
+    laneX: -0.195807
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 20.953021
+    laneX: -0.381297
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 21.465841
+    laneX: -0.458792
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 21.978662
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 22.491482
+    laneX: -0.737028
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 23.004303
+    laneX: -0.492841
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 23.517123
+    laneX: -0.204704
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 24.029944
+    laneX: 0.077298
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 24.542764
+    laneX: 0.000000
+    tileType: 1
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 25.055585
+    laneX: 0.589744
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 25.568405
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 26.081226
+    laneX: 0.825659
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 26.594046
+    laneX: 0.618419
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 27.106867
+    laneX: 0.345402
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 27.619687
+    laneX: 0.054063
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 28.132508
+    laneX: -0.535681
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 28.645328
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 29.158149
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 29.670969
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 30.183790
+    laneX: -0.728670
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 30.696610
+    laneX: -0.481830
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 31.209431
+    laneX: 0.107914
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 31.722251
+    laneX: 0.567744
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 32.235072
+    laneX: 0.791473
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 32.747892
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 33.260713
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 33.773533
+    laneX: 0.819130
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 34.286354
+    laneX: 0.229386
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 34.799174
+    laneX: -0.146249
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 35.311995
+    laneX: -0.437258
+    tileType: 2
+    themeIndex: 1
+    arcHeightMultiplier: 1.55
+  - time: 36.337636
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 36.850456
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 37.363277
+    laneX: -0.406133
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 37.876097
+    laneX: -0.240174
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 38.388918
+    laneX: 0.009249
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 38.901738
+    laneX: 0.298782
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 39.414559
+    laneX: 0.578097
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 39.927379
+    laneX: 0.798644
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 40.440200
+    laneX: 0.442086
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 40.953021
+    laneX: 0.446966
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 41.465841
+    laneX: 0.332436
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 41.978662
+    laneX: 0.118405
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 42.491482
+    laneX: -0.157926
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 43.004303
+    laneX: -0.448523
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 43.517123
+    laneX: -0.222873
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 44.029944
+    laneX: -0.396767
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 44.542764
+    laneX: -0.459976
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 45.055585
+    laneX: -0.401514
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 45.568405
+    laneX: -0.231542
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 46.081226
+    laneX: 0.020394
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 46.594046
+    laneX: -0.169498
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 47.106867
+    laneX: 0.108355
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 47.619687
+    laneX: 0.325657
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 48.132508
+    laneX: 0.444635
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 48.645328
+    laneX: 0.444608
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 49.158149
+    laneX: 0.000000
+    tileType: 1
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 49.670969
+    laneX: 0.588244
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 50.183790
+    laneX: 0.310374
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 50.696610
+    laneX: 0.020272
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 51.209431
+    laneX: -0.231637
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 51.722251
+    laneX: -0.401565
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 52.235072
+    laneX: -0.459975
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 52.747892
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 53.260713
+    laneX: -0.702777
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 53.773533
+    laneX: -0.448400
+    tileType: 2
+    themeIndex: 3
+    arcHeightMultiplier: 1.55
+  - time: 54.799174
+    laneX: 0.118515
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 55.311995
+    laneX: 0.332510
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 55.824815
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 56.337636
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 56.850456
+    laneX: 0.798566
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 57.363277
+    laneX: 0.577985
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 57.876097
+    laneX: 0.298654
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 58.388918
+    laneX: 0.009128
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 58.901738
+    laneX: -0.580616
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 59.414559
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 59.927379
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 60.440200
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 60.953021
+    laneX: -0.693881
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 61.465841
+    laneX: -0.437134
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 61.978662
+    laneX: 0.152609
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 62.491482
+    laneX: 0.608573
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 63.004303
+    laneX: 0.819202
+    tileType: 2
+    themeIndex: 3
+    arcHeightMultiplier: 1.55
+  - time: 64.029944
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 64.542764
+    laneX: 0.791394
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 65.055585
+    laneX: 0.201650
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 65.568405
+    laneX: -0.193083
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 66.081226
+    laneX: -0.481951
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 66.594046
+    laneX: -0.728762
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 67.106867
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 67.619687
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 68.132508
+    laneX: -0.386574
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 68.645328
+    laneX: -0.204856
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 69.158149
+    laneX: 0.054187
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 69.670969
+    laneX: 0.345529
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 70.183790
+    laneX: 0.618527
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 70.696610
+    laneX: 0.825729
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 71.209431
+    laneX: 0.451119
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 71.722251
+    laneX: 0.436376
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 72.235072
+    laneX: 0.304065
+    tileType: 2
+    themeIndex: 3
+    arcHeightMultiplier: 1.55
+  - time: 73.260713
+    laneX: -0.204833
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 73.773533
+    laneX: -0.492961
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 74.286354
+    laneX: -0.257119
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 74.799174
+    laneX: -0.414867
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 75.311995
+    laneX: -0.458784
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 75.824815
+    laneX: -0.381238
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 76.337636
+    laneX: -0.195706
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 76.850456
+    laneX: 0.065561
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 77.363277
+    laneX: -0.122851
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 77.876097
+    laneX: 0.148374
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 78.388918
+    laneX: 0.352091
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 78.901738
+    laneX: 0.452890
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 79.414559
+    laneX: 0.433249
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 79.927379
+    laneX: 0.296582
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 80.440200
+    laneX: 0.546646
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 80.953021
+    laneX: 0.263408
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 81.465841
+    laneX: -0.023899
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 81.978662
+    laneX: -0.265335
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 82.491482
+    laneX: -0.418932
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 83.004303
+    laneX: -0.457992
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 83.517123
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 84.029944
+    laneX: -0.666433
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 84.542764
+    laneX: -0.403016
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 85.055585
+    laneX: -0.111264
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 85.568405
+    laneX: 0.158111
+    tileType: 0
+    themeIndex: 3
+    arcHeightMultiplier: 1.0
+  - time: 86.081226
+    laneX: 0.000000
+    tileType: 1
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 86.594046
+    laneX: 0.589744
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 87.106867
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 87.619687
+    laneX: 0.768948
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 88.132508
+    laneX: 0.536022
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 88.645328
+    laneX: 0.251641
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 89.158149
+    laneX: -0.034763
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 89.670969
+    laneX: -0.624507
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 90.183790
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 90.696610
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 91.209431
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 91.722251
+    laneX: -0.657039
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 92.235072
+    laneX: -0.391547
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 92.747892
+    laneX: 0.198197
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 93.260713
+    laneX: 0.647736
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 93.773533
+    laneX: 0.844311
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 94.286354
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 94.799174
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 95.311995
+    laneX: 0.761164
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 95.824815
+    laneX: 0.171421
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 96.337636
+    laneX: -0.240129
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 96.850456
+    laneX: -0.525550
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 97.363277
+    laneX: -0.761336
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 97.876097
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 98.388918
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 98.901738
+    laneX: -0.364182
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 99.414559
+    laneX: -0.167527
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 99.927379
+    laneX: 0.099965
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 100.440200
+    laneX: 0.391798
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 100.953021
+    laneX: 0.657245
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 101.465841
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 101.978662
+    laneX: 0.457026
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 102.491482
+    laneX: 0.422728
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 103.004303
+    laneX: 0.273233
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 103.517123
+    laneX: 0.034527
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 104.029944
+    laneX: -0.251898
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 104.542764
+    laneX: -0.536255
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 105.055585
+    laneX: -0.289117
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 105.568405
+    laneX: -0.430006
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 106.081226
+    laneX: -0.454433
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 106.594046
+    laneX: -0.358152
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 107.106867
+    laneX: -0.157900
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 107.619687
+    laneX: 0.111517
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 108.132508
+    laneX: -0.076734
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 108.645328
+    laneX: 0.186637
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 109.158149
+    laneX: 0.375848
+    tileType: 2
+    themeIndex: 2
+    arcHeightMultiplier: 1.55
+  - time: 110.183790
+    laneX: 0.418845
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 110.696610
+    laneX: 0.265157
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 111.209431
+    laneX: 0.503661
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 111.722251
+    laneX: 0.216335
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 112.235072
+    laneX: -0.066877
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 112.747892
+    laneX: -0.296747
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 113.260713
+    laneX: -0.433319
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 113.773533
+    laneX: -0.452853
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 114.286354
+    laneX: -0.831954
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 114.799174
+    laneX: -0.628160
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 115.311995
+    laneX: -0.356895
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 115.824815
+    laneX: -0.065312
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 116.337636
+    laneX: 0.195907
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 116.850456
+    laneX: 0.381356
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 117.363277
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 117.876097
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 118.388918
+    laneX: 0.736938
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 118.901738
+    laneX: 0.492721
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 119.414559
+    laneX: 0.204576
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 119.927379
+    laneX: -0.077412
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 120.440200
+    laneX: -0.667156
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 120.953021
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 121.465841
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 121.978662
+    laneX: -0.825589
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 122.491482
+    laneX: -0.618311
+    tileType: 0
+    themeIndex: 2
+    arcHeightMultiplier: 1.0
+  - time: 123.004303
+    laneX: 0.000000
+    tileType: 1
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 123.517123
+    laneX: 0.426061
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 124.029944
+    laneX: 0.685055
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 124.542764
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 125.055585
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 125.568405
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 126.081226
+    laneX: 0.728578
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 126.594046
+    laneX: 0.138835
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 127.106867
+    laneX: -0.287174
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 127.619687
+    laneX: -0.567857
+    tileType: 2
+    themeIndex: 1
+    arcHeightMultiplier: 1.55
+  - time: 128.645328
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 129.158149
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 129.670969
+    laneX: -0.339057
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 130.183790
+    laneX: -0.128355
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 130.696610
+    laneX: 0.146376
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 131.209431
+    laneX: 0.437381
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 131.722251
+    laneX: 0.694077
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 132.235072
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 132.747892
+    laneX: 0.459782
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 133.260713
+    laneX: 0.406083
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 133.773533
+    laneX: 0.240081
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 134.286354
+    laneX: -0.009371
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 134.799174
+    laneX: -0.298910
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 135.311995
+    laneX: -0.578210
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 135.824815
+    laneX: -0.318721
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 136.337636
+    laneX: -0.442115
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 136.850456
+    laneX: -0.446941
+    tileType: 2
+    themeIndex: 1
+    arcHeightMultiplier: 1.55
+  - time: 137.876097
+    laneX: -0.118294
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 138.388918
+    laneX: 0.158053
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 138.901738
+    laneX: -0.031355
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 139.414559
+    laneX: 0.222970
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 139.927379
+    laneX: 0.396820
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 140.440200
+    laneX: 0.459977
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 140.953021
+    laneX: 0.401462
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 141.465841
+    laneX: 0.231447
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 141.978662
+    laneX: 0.459484
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 142.491482
+    laneX: 0.169370
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 143.004303
+    laneX: -0.108467
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 143.517123
+    laneX: -0.325733
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 144.029944
+    laneX: -0.444662
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 144.542764
+    laneX: -0.444581
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 145.055585
+    laneX: -0.805506
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 145.568405
+    laneX: -0.588132
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 146.081226
+    laneX: -0.310246
+    tileType: 2
+    themeIndex: 1
+    arcHeightMultiplier: 1.55
+  - time: 147.106867
+    laneX: 0.231732
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 147.619687
+    laneX: 0.401616
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 148.132508
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 148.645328
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 149.158149
+    laneX: 0.702680
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 149.670969
+    laneX: 0.448277
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 150.183790
+    laneX: 0.157670
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 150.696610
+    laneX: -0.118625
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 151.209431
+    laneX: -0.708369
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 151.722251
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 152.235072
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 152.747892
+    laneX: -0.798489
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 153.260713
+    laneX: -0.577872
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 153.773533
+    laneX: -0.298526
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 154.286354
+    laneX: 0.291218
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 154.799174
+    laneX: 0.720361
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 155.311995
+    laneX: 0.850000
+    tileType: 2
+    themeIndex: 1
+    arcHeightMultiplier: 1.55
+  - time: 156.337636
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 156.850456
+    laneX: 0.693783
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 157.363277
+    laneX: 0.104039
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 157.876097
+    laneX: -0.334006
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 158.388918
+    laneX: -0.608683
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 158.901738
+    laneX: -0.819274
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 159.414559
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 1
+    arcHeightMultiplier: 1.0
+  - time: 159.927379
+    laneX: 0.000000
+    tileType: 1
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 160.440200
+    laneX: -0.311314
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 160.953021
+    laneX: -0.087517
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 161.465841
+    laneX: 0.193211
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 161.978662
+    laneX: 0.482071
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 162.491482
+    laneX: 0.728854
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 163.004303
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 163.517123
+    laneX: 0.459373
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 164.029944
+    laneX: 0.386517
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 164.542764
+    laneX: 0.204757
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 165.055585
+    laneX: -0.054311
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 165.568405
+    laneX: -0.345656
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 166.081226
+    laneX: -0.618635
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 166.594046
+    laneX: -0.345800
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 167.106867
+    laneX: -0.451139
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 167.619687
+    laneX: -0.436343
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 168.132508
+    laneX: -0.303984
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 168.645328
+    laneX: -0.077068
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 169.158149
+    laneX: 0.204961
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 169.670969
+    laneX: 0.013081
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 170.183790
+    laneX: 0.257209
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 170.696610
+    laneX: 0.414912
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 171.209431
+    laneX: 0.458777
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 171.722251
+    laneX: 0.381178
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 172.235072
+    laneX: 0.195606
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 172.747892
+    laneX: 0.414315
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 173.260713
+    laneX: 0.122724
+    tileType: 0
+    themeIndex: 4
+    arcHeightMultiplier: 1.0
+  - time: 173.773533
+    laneX: 0.000000
+    tileType: 1
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 174.286354
+    laneX: -0.352160
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 174.799174
+    laneX: -0.452908
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 175.311995
+    laneX: -0.433214
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 175.824815
+    laneX: -0.776500
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 176.337636
+    laneX: -0.546530
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 176.850456
+    laneX: -0.263279
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 177.363277
+    laneX: 0.024018
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 177.876097
+    laneX: 0.265424
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 178.388918
+    laneX: 0.418975
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 178.901738
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 179.414559
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 179.927379
+    laneX: 0.666331
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 180.440200
+    laneX: 0.402891
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 180.953021
+    laneX: 0.111137
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 181.465841
+    laneX: -0.158217
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 181.978662
+    laneX: -0.747961
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 182.491482
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 183.004303
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 183.517123
+    laneX: -0.768864
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 184.029944
+    laneX: -0.535906
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 184.542764
+    laneX: -0.251513
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 185.055585
+    laneX: 0.338231
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 185.568405
+    laneX: 0.753495
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 186.081226
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 186.594046
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 187.106867
+    laneX: 0.849977
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 187.619687
+    laneX: 0.656936
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 188.132508
+    laneX: 0.067192
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 188.645328
+    laneX: -0.380413
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 189.158149
+    laneX: -0.647840
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 189.670969
+    laneX: -0.844376
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 190.183790
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 190.696610
+    laneX: -0.850000
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 191.209431
+    laneX: -0.281079
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 191.722251
+    laneX: -0.045198
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 192.235072
+    laneX: 0.240257
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 192.747892
+    laneX: 0.525667
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 193.260713
+    laneX: 0.761422
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 193.773533
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 194.286354
+    laneX: 0.455802
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 194.799174
+    laneX: 0.364117
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 195.311995
+    laneX: 0.167422
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 195.824815
+    laneX: -0.100091
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 196.337636
+    laneX: -0.391924
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 196.850456
+    laneX: -0.657349
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 197.363277
+    laneX: -0.370229
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 197.876097
+    laneX: -0.457038
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 198.388918
+    laneX: -0.422687
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 198.901738
+    laneX: -0.273146
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 199.414559
+    laneX: -0.034409
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 199.927379
+    laneX: 0.252027
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 200.440200
+    laneX: 0.056372
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 200.953021
+    laneX: 0.289201
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 201.465841
+    laneX: 0.430043
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 201.978662
+    laneX: 0.454417
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 202.491482
+    laneX: 0.358086
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 203.004303
+    laneX: 0.157794
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 203.517123
+    laneX: 0.368357
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 204.029944
+    laneX: 0.076609
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 204.542764
+    laneX: -0.186739
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 205.055585
+    laneX: -0.375909
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 205.568405
+    laneX: -0.458021
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 206.081226
+    laneX: -0.418802
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 206.594046
+    laneX: -0.745068
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 207.106867
+    laneX: -0.503542
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 207.619687
+    laneX: -0.216207
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 208.132508
+    laneX: 0.066993
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 208.645328
+    laneX: 0.296830
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 209.158149
+    laneX: 0.433354
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 209.670969
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 210.183790
+    laneX: 0.831886
+    tileType: 0
+    themeIndex: 5
+    arcHeightMultiplier: 1.0
+  - time: 210.696610
+    laneX: 0.000000
+    tileType: 1
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 211.209431
+    laneX: 0.356769
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 211.722251
+    laneX: 0.065187
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
+  - time: 212.235072
+    laneX: -0.196008
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.25
+  - time: 213.773533
+    laneX: -0.414730
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.25
+  - time: 215.311995
+    laneX: 0.275553
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.25
+  - time: 216.850456
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.25
+  - time: 218.388918
+    laneX: 0.618203
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.25
+  - time: 219.927379
+    laneX: -0.201797
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.25
+  - time: 221.465841
+    laneX: -0.410474
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.25
+  - time: 223.004303
+    laneX: 0.287302
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.25
+  - time: 224.542764
+    laneX: 0.850000
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.25
+  - time: 226.081226
+    laneX: 0.608245
+    tileType: 0
+    themeIndex: 0
+    arcHeightMultiplier: 1.0
